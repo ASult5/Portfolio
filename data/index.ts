@@ -107,33 +107,33 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+      "Working with Raahim was a seamless experience. He transformed our vision into a sleek, user-friendly site that makes it easy for customers to connect with our brand. His attention to detail and ability to simplify complex ideas made the entire process effortless for us.",
+    name: "Matthew Michaelson",
+    title: "Co-Founder & CEO, Smalls",
   },
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+      "We needed an online store that not only looked good but was easy for us to manage and update. Raahim delivered exactly that. He built a website that’s clean, intuitive, and has helped us reach more customers while saving us time on the backend.",
+    name: "Farah Khan",
+    title: "Managing Director, KDJ Inspired (USA)",
   },
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+      "Our brand is all about being bold and disruptive, and Raahim nailed it. He captured our personality perfectly in the design and gave us a website that’s powerful, fast, and incredibly easy for our team to update. He made the entire process smooth from start to finish.",
+    name: "James Lee",
+    title: "Founder & Creative Director, BAD Marketing (UK)",
   },
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+      "We wanted our customers to feel the same elegance online that they experience with our products. Raahim brought that vision to life. The site he built is beautiful, simple to navigate, and very easy for us to maintain, exactly what we needed.",
+    name: "Jamila Petrova",
+    title: "CEO, Gacek Home Decor (Canada/Europe)",
   },
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+      "Our biggest challenge was creating an online presence that felt authentic to our brand and was simple for our customers to use. Raahim delivered beyond our expectations. He built a warm, inviting site that makes online ordering effortless for our customers and easy for us to manage.",
+    name: "Ahmed Raza",
+    title: "Owner & Manager, Alvigha Food, Karachi",
   },
 ];
 
@@ -180,7 +180,7 @@ export const workExperience = [
   },
   {
     id: 2,
-    title: "Mobile App Dev - JSM Tech",
+    title: "Mobile App Dev",
     desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
     className: "md:col-span-2", // change to md:col-span-2
     thumbnail: "/exp2.svg",
@@ -202,16 +202,10 @@ export const workExperience = [
 ];
 
 export const socialMedia = [
+  
   {
     id: 1,
-    img: "/git.svg",
-  },
-  {
-    id: 2,
     img: "/twit.svg",
   },
-  {
-    id: 3,
-    img: "/link.svg",
-  },
+  
 ];
